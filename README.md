@@ -27,6 +27,7 @@ imgascii - Turn any image into beautiful ASCII art instantly. Upload, convert, a
    # Or to run with coverage:
    npm run test:coverage
    ```
+   `npm run test:coverage` writes HTML/JSON reports to the local `coverage/` folder (which is gitignored and not committed).
 
 4. **Build for Production**
    ```bash

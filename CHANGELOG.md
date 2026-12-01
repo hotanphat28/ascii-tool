@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-01
+
+### Changed
+- **Repository Hygiene (`.gitignore`)**: Added ignore rules for locally generated artifacts (`coverage`, `.vite`, `.cache`, `*.tsbuildinfo`), environment files (`.env`, `.env.*`, `!.env.example`), and Windows OS metadata (`Thumbs.db`, `Desktop.ini`).
+- **Dependencies**: Updated `package-lock.json`.
+
+### Removed
+- **Tracked Coverage Reports**: Untracked the generated `coverage/` directory from version control so local test reports are no longer pushed to GitHub.
+
 ## [1.1.0] - 2026-09-06
 
 ### Added

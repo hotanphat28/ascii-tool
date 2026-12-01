@@ -35,6 +35,7 @@ Previous iterations used FFMpeg for `.webm` video exports of 3D animations. This
 ### 5. Deterministic Testing Strategy
 The testing infrastructure utilizes `vitest`, `jsdom`, and `React Testing Library`. To keep tests fast and deterministic without complex Canvas API mocks, the core pixel-to-ASCII luminance math (`mapPixelToAscii`) was extracted into a pure function.
 - **Why?** This adheres to the AAA (Arrange-Act-Assert) pattern and ensures core business logic is heavily tested (100% coverage on math and state) while keeping the test suite runtime under 2 seconds.
+- **Local Artifacts**: Coverage reports generated in `coverage/`, along with local build, cache, and environment artifacts (`dist/`, `.vite/`, `.cache/`, `.env*`), are kept local and excluded from version control via `.gitignore`.
 
 ## Core Modules
 
